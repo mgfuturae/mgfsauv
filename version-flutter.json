@@ -1,8 +1,8 @@
 {
-  "version": "4.8.4.0",
-  "notes": "Sauvegardes : la lecture d'une sauvegarde ne s'arrête plus sur une erreur au mot de passe (pour « Reprendre des fiches »).",
-  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-windows-4.8.4.0.zip",
-  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-windows-4.8.4.0.zip",
-  "sha256": "ef529217b6724ab4544ca352681a57e93ad0e7f17e22e64b395c9c3f613b937a",
-  "signature": "9357a2e400a5cc20fe480c9adbbba6a40e4612b296c05e9639ba5e947724495cbce4d80a8fbfd5c9bfff5cb6d5d554ac7bdb57e9bf1921bd7d642760cf66110c"
+  "version": "4.8.5.0",
+  "notes": "Mes Activités : sur Android, le mail des dépenses arrive dans Outlook ou Gmail avec ses destinataires, en plus du sujet, du texte et des justificatifs.",
+  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-windows-4.8.5.0.zip",
+  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-windows-4.8.5.0.zip",
+  "sha256": "6f0d5381524787599ae22201aa8a900c33c07cec4f4dd3163cd050636ad24358",
+  "signature": "fbe6456b6fa572ffa3d75e47b34fa9714ceb1af4b496e35e5c700a01d7bdd307278545fa2ba060d3f9294a1ad661bb9e4f1190851b3c73017a313df11407d20f"
 }
