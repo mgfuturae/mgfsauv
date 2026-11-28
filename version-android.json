@@ -1,8 +1,8 @@
 {
-  "version": "4.8.6.0",
-  "notes": "Mes Activités : dans le mail des dépenses, le premier destinataire est en « À », les autres en copie (sur Android, dans Outlook ou Gmail, comme sur PC).",
-  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-android-4.8.6.0.apk",
-  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-android-4.8.6.0.apk",
-  "sha256": "bff4f43e90ae8da124c376b06586467ba2a816f53f08f02f35dbddf9927dafb2",
-  "signature": "0dd23cbe2487e478235715fb0f662f4debe5b72258b55bbbd3c3c26ee5df80ead6135b0a27aa4040d6ba8677c2291cbc5d7cffaca0502f5d636d32f5735a9203"
+  "version": "4.8.7.0",
+  "notes": "Mes Activités : les trois contacts de la fiche sont cochés d'office dans le mail des dépenses, le principal en « À », les autres en copie.",
+  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-android-4.8.7.0.apk",
+  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-android-4.8.7.0.apk",
+  "sha256": "8a6065045ed1a6a4c6da6f63b974a5971eacb3bd9fde9a85c60de933a0e24273",
+  "signature": "458b18f624a6095e310674f64f95f77e05dfa61e476d3d6c097d6ae9fac3d16af637451ef0dc9f9c8d221593c43bc43ae13fc767505a900f7ee112bc79870000"
 }
