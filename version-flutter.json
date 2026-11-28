@@ -1,8 +1,8 @@
 {
-  "version": "4.8.7.0",
-  "notes": "Mes Activités : les trois contacts de la fiche sont cochés d'office dans le mail des dépenses, le principal en « À », les autres en copie.",
-  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-windows-4.8.7.0.zip",
-  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-windows-4.8.7.0.zip",
-  "sha256": "7125445dba1ee23be277419d2ee2f4d37a3e6a911118887e05041a2342f70c47",
-  "signature": "4156f4ac87ffe1ba409dd1fae58977708ac5a1bb7f6f58be733abe3d7a2ae8d5af89339844dfaeecbe4506e6cc8cb3512082ab393dcd95695eef2c756db45809"
+  "version": "4.8.8.0",
+  "notes": "Numéro de série : le nom du titulaire ne change plus qu'avec un nouveau numéro de l'éditeur.",
+  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-windows-4.8.8.0.zip",
+  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-windows-4.8.8.0.zip",
+  "sha256": "2e62332613979522306775850e8d63d074121e91b5d10c1a1ef8762de1508863",
+  "signature": "d360303ceb5040da861732d3bc3d43cb15b779b3f217e47fd27d5b58354046d2c889e3e7a09c7f1ea44195178c2af75fe133af6cff273c5d52ca39d8ee81e80c"
 }
