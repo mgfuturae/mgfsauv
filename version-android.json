@@ -1,8 +1,8 @@
 {
-  "version": "4.8.7.0",
-  "notes": "Mes Activités : les trois contacts de la fiche sont cochés d'office dans le mail des dépenses, le principal en « À », les autres en copie.",
-  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-android-4.8.7.0.apk",
-  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-android-4.8.7.0.apk",
-  "sha256": "8a6065045ed1a6a4c6da6f63b974a5971eacb3bd9fde9a85c60de933a0e24273",
-  "signature": "458b18f624a6095e310674f64f95f77e05dfa61e476d3d6c097d6ae9fac3d16af637451ef0dc9f9c8d221593c43bc43ae13fc767505a900f7ee112bc79870000"
+  "version": "4.8.8.0",
+  "notes": "Numéro de série : le nom du titulaire ne change plus qu'avec un nouveau numéro de l'éditeur.",
+  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-android-4.8.8.0.apk",
+  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-android-4.8.8.0.apk",
+  "sha256": "fed73c814a73470ec9d0d8961548fcb83fd7c7eef3ba100f9ffe7969cdf85fab",
+  "signature": "113466e734d5e4a1e407654b8455f3757a6f7a8fce93aa9cd164539e12ee5f85ae1d6a3aed07c22fee9bd6e3b7d5464856def05e5304efe5d06f781d1925920c"
 }
