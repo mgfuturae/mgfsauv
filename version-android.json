@@ -1,8 +1,8 @@
 {
-  "version": "4.8.5.0",
-  "notes": "Mes Activités : sur Android, le mail des dépenses arrive dans Outlook ou Gmail avec ses destinataires, en plus du sujet, du texte et des justificatifs.",
-  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-android-4.8.5.0.apk",
-  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-android-4.8.5.0.apk",
-  "sha256": "9d60195fb8fde413c57c7b5437f10f0f6bd02d83bdeab3d5cf3ca13bf6fa2489",
-  "signature": "64e03a4795e6dfd35bd1a06c5d1c8f19296686a8ec1967f43301bcef0a67d472e0adb051bdf57609bbe7271ad5903c7c36895f234649a27a02b2499568472c07"
+  "version": "4.8.6.0",
+  "notes": "Mes Activités : dans le mail des dépenses, le premier destinataire est en « À », les autres en copie (sur Android, dans Outlook ou Gmail, comme sur PC).",
+  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-android-4.8.6.0.apk",
+  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-android-4.8.6.0.apk",
+  "sha256": "bff4f43e90ae8da124c376b06586467ba2a816f53f08f02f35dbddf9927dafb2",
+  "signature": "0dd23cbe2487e478235715fb0f662f4debe5b72258b55bbbd3c3c26ee5df80ead6135b0a27aa4040d6ba8677c2291cbc5d7cffaca0502f5d636d32f5735a9203"
 }
