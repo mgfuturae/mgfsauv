@@ -1,8 +1,8 @@
 {
-  "version": "4.8.4.0",
-  "notes": "Sauvegardes : la lecture d'une sauvegarde ne s'arrête plus sur une erreur au mot de passe (pour « Reprendre des fiches »).",
-  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-android-4.8.4.0.apk",
-  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-android-4.8.4.0.apk",
-  "sha256": "f6a36cb4befaacd27dbf4dbbaba92d0d833ab22710f18784b5cbe856226611cd",
-  "signature": "5652ee024ffa321df9c4703bd4515fb4acd2b062b9a7e703b5ba06ff56d0e71b265cf4e439bb1ffea1f9a90f206b72dedb1d6475a6951b1fb3553d883703f70a"
+  "version": "4.8.5.0",
+  "notes": "Mes Activités : sur Android, le mail des dépenses arrive dans Outlook ou Gmail avec ses destinataires, en plus du sujet, du texte et des justificatifs.",
+  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-android-4.8.5.0.apk",
+  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-android-4.8.5.0.apk",
+  "sha256": "9d60195fb8fde413c57c7b5437f10f0f6bd02d83bdeab3d5cf3ca13bf6fa2489",
+  "signature": "64e03a4795e6dfd35bd1a06c5d1c8f19296686a8ec1967f43301bcef0a67d472e0adb051bdf57609bbe7271ad5903c7c36895f234649a27a02b2499568472c07"
 }
