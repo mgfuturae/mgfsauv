@@ -1,8 +1,8 @@
 {
-  "version": "4.8.5.0",
-  "notes": "Mes Activités : sur Android, le mail des dépenses arrive dans Outlook ou Gmail avec ses destinataires, en plus du sujet, du texte et des justificatifs.",
-  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-windows-4.8.5.0.zip",
-  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-windows-4.8.5.0.zip",
-  "sha256": "6f0d5381524787599ae22201aa8a900c33c07cec4f4dd3163cd050636ad24358",
-  "signature": "fbe6456b6fa572ffa3d75e47b34fa9714ceb1af4b496e35e5c700a01d7bdd307278545fa2ba060d3f9294a1ad661bb9e4f1190851b3c73017a313df11407d20f"
+  "version": "4.8.6.0",
+  "notes": "Mes Activités : dans le mail des dépenses, le premier destinataire est en « À », les autres en copie (sur Android, dans Outlook ou Gmail, comme sur PC).",
+  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-windows-4.8.6.0.zip",
+  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-windows-4.8.6.0.zip",
+  "sha256": "4fb8f15d1836bf84a866a4dd566da82e0d21d09d76e1c217e15bdc501f8644ca",
+  "signature": "1b5ec5818b3bf5ffec30f731822b46367ea6a7f696816190ce4fad0f9a859dcd1659864242e1bce7ef7f3e0529ce8de0afcf0ddf84b376095464b90da6c1db0a"
 }
