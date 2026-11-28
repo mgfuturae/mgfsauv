@@ -1,8 +1,8 @@
 {
-  "version": "4.8.8.0",
-  "notes": "Numéro de série : le nom du titulaire ne change plus qu'avec un nouveau numéro de l'éditeur.",
-  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-windows-4.8.8.0.zip",
-  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-windows-4.8.8.0.zip",
-  "sha256": "2e62332613979522306775850e8d63d074121e91b5d10c1a1ef8762de1508863",
-  "signature": "d360303ceb5040da861732d3bc3d43cb15b779b3f217e47fd27d5b58354046d2c889e3e7a09c7f1ea44195178c2af75fe133af6cff273c5d52ca39d8ee81e80c"
+  "version": "4.8.9.0",
+  "notes": "Numéro de série : les options du code du jour ne se devinent plus à partir d'un autre code.",
+  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-windows-4.8.9.0.zip",
+  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-windows-4.8.9.0.zip",
+  "sha256": "a979d4668bba67de3a080253ea44189295cf5f04f8c9e5dba251daca12ad4207",
+  "signature": "710bb042e72b775a1fe594ffd3a3040480780640085e29cc029727e7294e9d2ad0c07b55e657a806daa169a653f22576bebf7abb3b9c4838608cb325cb43600e"
 }
