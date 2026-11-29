@@ -1,8 +1,8 @@
 {
-  "version": "4.9.3.0",
-  "notes": "Synchronisation : les documents joints ne figent plus l'écran au démarrage.",
-  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-windows-4.9.3.0.zip",
-  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-windows-4.9.3.0.zip",
-  "sha256": "cad8843db9d1ff0a8217210fb66608ec03a15b4c1c9df52f2b8cf57881dd67d8",
-  "signature": "81890809290e9185c816000382b85dc03298bdef28936d51b07126b0822bf3159417e3b4469160e07d20f6f5e925807635329f866e33765fc90844ce6e47670b"
+  "version": "4.9.4.0",
+  "notes": "Synchronisation : les documents déjà en ligne ne sont plus redécrits à chaque échange.",
+  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-windows-4.9.4.0.zip",
+  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-windows-4.9.4.0.zip",
+  "sha256": "66c6e2569f06fc1a2a2a4fadc72876a709286a7cce23c87a7f6b7311403daa2b",
+  "signature": "e4e7f33f5a5f9ddb84b2dec75b107ec941ba2369288d234815c96691053073ba1e694cd23a107b70de3c8bf2a26db47020ae4bba7eb13d65530c01e13d216808"
 }
