@@ -1,8 +1,8 @@
 {
-  "version": "4.9.4.0",
-  "notes": "Synchronisation : les documents déjà en ligne ne sont plus redécrits à chaque échange.",
-  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-windows-4.9.4.0.zip",
-  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-windows-4.9.4.0.zip",
-  "sha256": "66c6e2569f06fc1a2a2a4fadc72876a709286a7cce23c87a7f6b7311403daa2b",
-  "signature": "e4e7f33f5a5f9ddb84b2dec75b107ec941ba2369288d234815c96691053073ba1e694cd23a107b70de3c8bf2a26db47020ae4bba7eb13d65530c01e13d216808"
+  "version": "4.9.5.0",
+  "notes": "Mon Quotidien : l'ordre des notes voyage entre le téléphone et le PC ; le dernier ordre choisi l'emporte.",
+  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-windows-4.9.5.0.zip",
+  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-windows-4.9.5.0.zip",
+  "sha256": "99cee6bfd62a1066679fb3882d68b807760df03a29ef7929e758a53aa332b6b8",
+  "signature": "bf3c437fe41bf42456c89ad77cff011f4051539943c8a222a588c19fec3cf2dd6eef61bdc2f3c41acdbbff5bc7f86212a0d84f791f3dab23c2ae7f7627407103"
 }
