@@ -1,8 +1,8 @@
 {
-  "version": "4.9.1.0",
-  "notes": "Mon Quotidien : une note se range en l'attrapant avec la souris (appui long sur le téléphone). Synchronisation : l'écran reste fluide pendant l'échange du démarrage.",
-  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-windows-4.9.1.0.zip",
-  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-windows-4.9.1.0.zip",
-  "sha256": "a9d11792deadd6c5330ddd9c60dbb31a4970d33e53faf705c9ccc72a5964bd0f",
-  "signature": "669570ae7a2f4911dd6f813b8bfdff3c90dda52ce4c0f47094a9a2e2d4790dd9b101c23ec0f3a1c142836bce6e373516ca678966bd0df0c0899e71850090f20a"
+  "version": "4.9.2.0",
+  "notes": "Diagnostic : la première minute de chaque ouverture note ce qui ralentit l'écran (fichier local, sans aucune donnée).",
+  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-windows-4.9.2.0.zip",
+  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-windows-4.9.2.0.zip",
+  "sha256": "1639dbe95d8f68c98c7ca43671d89a31619d0d21e891f00fc441d10ab6858fd5",
+  "signature": "f8bf49518568914caac2a973dc931a076e314db7d9c9526da1090d01652538c3e84fa8f37717aa02464ab170118838127916c893a1be1f5b7232fda3b3d66e05"
 }
