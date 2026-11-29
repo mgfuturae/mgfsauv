@@ -1,8 +1,8 @@
 {
-  "version": "4.9.4.0",
-  "notes": "Synchronisation : les documents déjà en ligne ne sont plus redécrits à chaque échange.",
-  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-android-4.9.4.0.apk",
-  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-android-4.9.4.0.apk",
-  "sha256": "0c8e2c485039f9c8d6b485fb9f24782b0cc5a62b889e599c9e7d9a1cbe7b55ad",
-  "signature": "a802085ca66b1b7a07bfc12c8368d36837e5aa9d7dca9795f71ea815c371bfa01a9b172dfd37e4ba23ca99ffc692d8691d2529323a0327ac9af35d3b5e095205"
+  "version": "4.9.5.0",
+  "notes": "Mon Quotidien : l'ordre des notes voyage entre le téléphone et le PC ; le dernier ordre choisi l'emporte.",
+  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-android-4.9.5.0.apk",
+  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-android-4.9.5.0.apk",
+  "sha256": "e6acd1aa2181aa0bd42edaa02ae461192f2f35bd2c2915c472903679ef6d454f",
+  "signature": "26b7adddb97ee63e7fc43860574cfd78de49d89410a2f4f706176a3d6d128b82b81d0a4fbab5ccc4f0c81606dcd66aa5ff4d624f3af05bb30a724ee2422e6b08"
 }
