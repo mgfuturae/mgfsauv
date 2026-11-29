@@ -1,8 +1,8 @@
 {
-  "version": "4.8.9.0",
-  "notes": "Numéro de série : les options du code du jour ne se devinent plus à partir d'un autre code.",
-  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-windows-4.8.9.0.zip",
-  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-windows-4.8.9.0.zip",
-  "sha256": "a979d4668bba67de3a080253ea44189295cf5f04f8c9e5dba251daca12ad4207",
-  "signature": "710bb042e72b775a1fe594ffd3a3040480780640085e29cc029727e7294e9d2ad0c07b55e657a806daa169a653f22576bebf7abb3b9c4838608cb325cb43600e"
+  "version": "4.9.0.0",
+  "notes": "Mon Quotidien : un carnet plus clair, des cartes que l'on range dans l'ordre voulu (glisser ou flèches), et une grande page pour écrire.",
+  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-windows-4.9.0.0.zip",
+  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-windows-4.9.0.0.zip",
+  "sha256": "14a904d452bb18025027803f59f48db34a749fe0aa7c21775027250b0a4f2e1e",
+  "signature": "2022efae21a29de2626fce1e63c7e03f4f13d01d414a9ea005a29fe1513d6f96b610550ba3d091ea73ee04e7dc01328245dd18a938ddb9e77ecb04cdfcbdc60d"
 }
