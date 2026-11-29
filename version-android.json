@@ -1,8 +1,8 @@
 {
-  "version": "4.9.3.0",
-  "notes": "Synchronisation : les documents joints ne figent plus l'écran au démarrage.",
-  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-android-4.9.3.0.apk",
-  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-android-4.9.3.0.apk",
-  "sha256": "d602789bfe85e85774d3de73aa18f22292a7f44ad2ad9d0c06c444cc6e060213",
-  "signature": "da02ff8ba23994f6a182dd9fd513d5a734972f2cb4ee1e4988dcae4dea93d314665b3b7e73e9dfba8708cf02aa51ca34e84d85d8aeceace90ca47707697d130e"
+  "version": "4.9.4.0",
+  "notes": "Synchronisation : les documents déjà en ligne ne sont plus redécrits à chaque échange.",
+  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-android-4.9.4.0.apk",
+  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-android-4.9.4.0.apk",
+  "sha256": "0c8e2c485039f9c8d6b485fb9f24782b0cc5a62b889e599c9e7d9a1cbe7b55ad",
+  "signature": "a802085ca66b1b7a07bfc12c8368d36837e5aa9d7dca9795f71ea815c371bfa01a9b172dfd37e4ba23ca99ffc692d8691d2529323a0327ac9af35d3b5e095205"
 }
