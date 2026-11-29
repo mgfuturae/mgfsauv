@@ -1,8 +1,8 @@
 {
-  "version": "4.9.0.0",
-  "notes": "Mon Quotidien : un carnet plus clair, des cartes que l'on range dans l'ordre voulu (glisser ou flèches), et une grande page pour écrire.",
-  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-android-4.9.0.0.apk",
-  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-android-4.9.0.0.apk",
-  "sha256": "8ae0871756cad705a543cbe78a4efb29a3f2faab793829d524f73555f24b41f1",
-  "signature": "8ab46c0591a875cfc8efff377588a90179c87cec3f822d90eb462dec9ae4ddd3d0daf671b36dc44879b520f778e2aaddf13316a0a5a97c6f91149a26aae32d0f"
+  "version": "4.9.1.0",
+  "notes": "Mon Quotidien : une note se range en l'attrapant avec la souris (appui long sur le téléphone). Synchronisation : l'écran reste fluide pendant l'échange du démarrage.",
+  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-android-4.9.1.0.apk",
+  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-android-4.9.1.0.apk",
+  "sha256": "33db6c47f4ba32861bd08653ebe48dfae53acd9f2af81e0c22005c39f778d716",
+  "signature": "7087a9c2cb806d9a43d2a9cf795a0197704fcb221dba44a16f81a4a3f70bc1e548462d1752d17d67be963cb7d6b8c8161b715f9332098742044035f383c29602"
 }
