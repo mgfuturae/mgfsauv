@@ -1,8 +1,8 @@
 {
-  "version": "4.9.0.0",
-  "notes": "Mon Quotidien : un carnet plus clair, des cartes que l'on range dans l'ordre voulu (glisser ou flèches), et une grande page pour écrire.",
-  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-windows-4.9.0.0.zip",
-  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-windows-4.9.0.0.zip",
-  "sha256": "14a904d452bb18025027803f59f48db34a749fe0aa7c21775027250b0a4f2e1e",
-  "signature": "2022efae21a29de2626fce1e63c7e03f4f13d01d414a9ea005a29fe1513d6f96b610550ba3d091ea73ee04e7dc01328245dd18a938ddb9e77ecb04cdfcbdc60d"
+  "version": "4.9.1.0",
+  "notes": "Mon Quotidien : une note se range en l'attrapant avec la souris (appui long sur le téléphone). Synchronisation : l'écran reste fluide pendant l'échange du démarrage.",
+  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-windows-4.9.1.0.zip",
+  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-windows-4.9.1.0.zip",
+  "sha256": "a9d11792deadd6c5330ddd9c60dbb31a4970d33e53faf705c9ccc72a5964bd0f",
+  "signature": "669570ae7a2f4911dd6f813b8bfdff3c90dda52ce4c0f47094a9a2e2d4790dd9b101c23ec0f3a1c142836bce6e373516ca678966bd0df0c0899e71850090f20a"
 }
