@@ -1,8 +1,8 @@
 {
-  "version": "4.9.2.0",
-  "notes": "Diagnostic : la première minute de chaque ouverture note ce qui ralentit l'écran (fichier local, sans aucune donnée).",
-  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-android-4.9.2.0.apk",
-  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-android-4.9.2.0.apk",
-  "sha256": "d0d53c4ddc360893dc4fea8d0e38da98cdd58d4019f52fd201f51f494619aab1",
-  "signature": "4a7692eeebf6726a63b5217ecd0cd9efedf0288060dfd8b9f3b0ffbc3663c51385c8dc7060738c913b115b7bf827557f8b9f2869f0d6fbc79f6344d0f205b404"
+  "version": "4.9.3.0",
+  "notes": "Synchronisation : les documents joints ne figent plus l'écran au démarrage.",
+  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-android-4.9.3.0.apk",
+  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-android-4.9.3.0.apk",
+  "sha256": "d602789bfe85e85774d3de73aa18f22292a7f44ad2ad9d0c06c444cc6e060213",
+  "signature": "da02ff8ba23994f6a182dd9fd513d5a734972f2cb4ee1e4988dcae4dea93d314665b3b7e73e9dfba8708cf02aa51ca34e84d85d8aeceace90ca47707697d130e"
 }
