@@ -1,8 +1,8 @@
 {
-  "version": "4.8.9.0",
-  "notes": "Numéro de série : les options du code du jour ne se devinent plus à partir d'un autre code.",
-  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-android-4.8.9.0.apk",
-  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-android-4.8.9.0.apk",
-  "sha256": "da2263a3395d9b570eb9fd83357a16fba76f65e7a0a1f61fcf88269528b25a2e",
-  "signature": "5f81d2dfc97ba57e3a51c7cfd89c8fcb1a6e2ff24688d0b91ae93f03c74757e26e561d208269aaf976b573784ac11b68be727b72dea85c5e8212afa0ca886607"
+  "version": "4.9.0.0",
+  "notes": "Mon Quotidien : un carnet plus clair, des cartes que l'on range dans l'ordre voulu (glisser ou flèches), et une grande page pour écrire.",
+  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-android-4.9.0.0.apk",
+  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-android-4.9.0.0.apk",
+  "sha256": "8ae0871756cad705a543cbe78a4efb29a3f2faab793829d524f73555f24b41f1",
+  "signature": "8ab46c0591a875cfc8efff377588a90179c87cec3f822d90eb462dec9ae4ddd3d0daf671b36dc44879b520f778e2aaddf13316a0a5a97c6f91149a26aae32d0f"
 }
