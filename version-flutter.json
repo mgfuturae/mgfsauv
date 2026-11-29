@@ -1,8 +1,8 @@
 {
-  "version": "4.9.2.0",
-  "notes": "Diagnostic : la première minute de chaque ouverture note ce qui ralentit l'écran (fichier local, sans aucune donnée).",
-  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-windows-4.9.2.0.zip",
-  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-windows-4.9.2.0.zip",
-  "sha256": "1639dbe95d8f68c98c7ca43671d89a31619d0d21e891f00fc441d10ab6858fd5",
-  "signature": "f8bf49518568914caac2a973dc931a076e314db7d9c9526da1090d01652538c3e84fa8f37717aa02464ab170118838127916c893a1be1f5b7232fda3b3d66e05"
+  "version": "4.9.3.0",
+  "notes": "Synchronisation : les documents joints ne figent plus l'écran au démarrage.",
+  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-windows-4.9.3.0.zip",
+  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-windows-4.9.3.0.zip",
+  "sha256": "cad8843db9d1ff0a8217210fb66608ec03a15b4c1c9df52f2b8cf57881dd67d8",
+  "signature": "81890809290e9185c816000382b85dc03298bdef28936d51b07126b0822bf3159417e3b4469160e07d20f6f5e925807635329f866e33765fc90844ce6e47670b"
 }
