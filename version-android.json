@@ -1,8 +1,8 @@
 {
-  "version": "4.9.1.0",
-  "notes": "Mon Quotidien : une note se range en l'attrapant avec la souris (appui long sur le téléphone). Synchronisation : l'écran reste fluide pendant l'échange du démarrage.",
-  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-android-4.9.1.0.apk",
-  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-android-4.9.1.0.apk",
-  "sha256": "33db6c47f4ba32861bd08653ebe48dfae53acd9f2af81e0c22005c39f778d716",
-  "signature": "7087a9c2cb806d9a43d2a9cf795a0197704fcb221dba44a16f81a4a3f70bc1e548462d1752d17d67be963cb7d6b8c8161b715f9332098742044035f383c29602"
+  "version": "4.9.2.0",
+  "notes": "Diagnostic : la première minute de chaque ouverture note ce qui ralentit l'écran (fichier local, sans aucune donnée).",
+  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-android-4.9.2.0.apk",
+  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-android-4.9.2.0.apk",
+  "sha256": "d0d53c4ddc360893dc4fea8d0e38da98cdd58d4019f52fd201f51f494619aab1",
+  "signature": "4a7692eeebf6726a63b5217ecd0cd9efedf0288060dfd8b9f3b0ffbc3663c51385c8dc7060738c913b115b7bf827557f8b9f2869f0d6fbc79f6344d0f205b404"
 }
