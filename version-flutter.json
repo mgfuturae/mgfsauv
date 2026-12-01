@@ -1,8 +1,8 @@
 {
-  "version": "4.9.5.0",
-  "notes": "Mon Quotidien : l'ordre des notes voyage entre le téléphone et le PC ; le dernier ordre choisi l'emporte.",
-  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-windows-4.9.5.0.zip",
-  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-windows-4.9.5.0.zip",
-  "sha256": "99cee6bfd62a1066679fb3882d68b807760df03a29ef7929e758a53aa332b6b8",
-  "signature": "bf3c437fe41bf42456c89ad77cff011f4051539943c8a222a588c19fec3cf2dd6eef61bdc2f3c41acdbbff5bc7f86212a0d84f791f3dab23c2ae7f7627407103"
+  "version": "4.9.6.0",
+  "notes": "Décès d'un proche : quand un parent, un conjoint ou un frère est mort, un dossier pour lui — les organismes à prévenir, une lettre prête à signer pour chacun (l'acte de décès derrière), le mail, et le suivi des envois et des réponses.",
+  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-windows-4.9.6.0.zip",
+  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-windows-4.9.6.0.zip",
+  "sha256": "cb0b7ccd1599c0b801948135e5eb0a7ed8063bab8e3f3294066408f3802cec8a",
+  "signature": "f0a731a1b4a3ce64b0ea5fee7f476a6cd32b8a3ffa0b6543528c5671f792f1909fd94921c41a3080b08a3ab307b790ea48101a574712813b0a9d9f65a7e0e305"
 }
