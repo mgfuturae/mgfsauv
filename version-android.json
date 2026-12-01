@@ -1,8 +1,8 @@
 {
-  "version": "4.9.6.0",
-  "notes": "Décès d'un proche : quand un parent, un conjoint ou un frère est mort, un dossier pour lui — les organismes à prévenir, une lettre prête à signer pour chacun (l'acte de décès derrière), le mail, et le suivi des envois et des réponses.",
-  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-android-4.9.6.0.apk",
-  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-android-4.9.6.0.apk",
-  "sha256": "380f6abbab0875e7e62ae6bddaf930ed3f634403f5c68e90b7748545585cb86e",
-  "signature": "1d3f72cbab9fe04282f4ef008116cbf6979d52e764dce6933a5f9872f2cb8b592bcaf6cc7f64e7f9ae76d5186ee5d969bc679930d3d224ef53d81336ec6c4209"
+  "version": "4.9.7.0",
+  "notes": "Décès d'un proche : plus de signe € à côté du notaire, et la liste des pièces jointes des lettres se tape dans la fiche.",
+  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-android-4.9.7.0.apk",
+  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-android-4.9.7.0.apk",
+  "sha256": "dbd290da056276a8a2cd0b227ca5fe6249e1017b6cc630c5d5f65db8b4ff8930",
+  "signature": "507fd3aa84c6eb57effaf8708217a9f7166ef98c0a8da72cbdbb86f98e0d03c883e034f63a038ca9430c05aedd555235ee7b247c780437b73080b17adec0c802"
 }
