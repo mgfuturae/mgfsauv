@@ -1,8 +1,8 @@
 {
-  "version": "4.9.5.0",
-  "notes": "Mon Quotidien : l'ordre des notes voyage entre le téléphone et le PC ; le dernier ordre choisi l'emporte.",
-  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-android-4.9.5.0.apk",
-  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-android-4.9.5.0.apk",
-  "sha256": "e6acd1aa2181aa0bd42edaa02ae461192f2f35bd2c2915c472903679ef6d454f",
-  "signature": "26b7adddb97ee63e7fc43860574cfd78de49d89410a2f4f706176a3d6d128b82b81d0a4fbab5ccc4f0c81606dcd66aa5ff4d624f3af05bb30a724ee2422e6b08"
+  "version": "4.9.6.0",
+  "notes": "Décès d'un proche : quand un parent, un conjoint ou un frère est mort, un dossier pour lui — les organismes à prévenir, une lettre prête à signer pour chacun (l'acte de décès derrière), le mail, et le suivi des envois et des réponses.",
+  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-android-4.9.6.0.apk",
+  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-android-4.9.6.0.apk",
+  "sha256": "380f6abbab0875e7e62ae6bddaf930ed3f634403f5c68e90b7748545585cb86e",
+  "signature": "1d3f72cbab9fe04282f4ef008116cbf6979d52e764dce6933a5f9872f2cb8b592bcaf6cc7f64e7f9ae76d5186ee5d969bc679930d3d224ef53d81336ec6c4209"
 }
