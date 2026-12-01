@@ -1,8 +1,8 @@
 {
-  "version": "4.9.6.0",
-  "notes": "Décès d'un proche : quand un parent, un conjoint ou un frère est mort, un dossier pour lui — les organismes à prévenir, une lettre prête à signer pour chacun (l'acte de décès derrière), le mail, et le suivi des envois et des réponses.",
-  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-windows-4.9.6.0.zip",
-  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-windows-4.9.6.0.zip",
-  "sha256": "cb0b7ccd1599c0b801948135e5eb0a7ed8063bab8e3f3294066408f3802cec8a",
-  "signature": "f0a731a1b4a3ce64b0ea5fee7f476a6cd32b8a3ffa0b6543528c5671f792f1909fd94921c41a3080b08a3ab307b790ea48101a574712813b0a9d9f65a7e0e305"
+  "version": "4.9.7.0",
+  "notes": "Décès d'un proche : plus de signe € à côté du notaire, et la liste des pièces jointes des lettres se tape dans la fiche.",
+  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-windows-4.9.7.0.zip",
+  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-windows-4.9.7.0.zip",
+  "sha256": "105eec2f7b8b481649ef23ead22115df8a5fbf9d7474fedde333417bf4b658c6",
+  "signature": "46b01b62839fc1cee49a15b2b1590cd015c02d13001ce5439cc1feb74890728ac0ccb2fcbd5e1e3af164ba85fd056a00e4207459b359157e4bed24ca2490ba0c"
 }
