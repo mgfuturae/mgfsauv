@@ -1,8 +1,8 @@
 {
-  "version": "4.9.8.0",
-  "notes": "Tout en zip : sur ordinateur, les documents d'une fiche — ou de toute une rubrique, un dossier par fiche — réunis dans un zip posé sur le Bureau. Mes Impôts : « Dons » dans la liste du champ « Impôt ».",
-  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-windows-4.9.8.0.zip",
-  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-windows-4.9.8.0.zip",
-  "sha256": "e154201c55a58ee1955c12f0bc9087218973bc823efa3aabb26165464c3396ac",
-  "signature": "774d601f56f91b43a33c94df4d3787f34d5251f8b30a94e88c4b73c0b93faf8f7f2f20bdf8c6a23935e5c0020e621fe621c69d49c635136950bd37d031025807"
+  "version": "4.9.9.0",
+  "notes": "Décès d'un proche n'est plus dans le menu : il s'ouvre depuis Mes Proches, par son bouton. Pièces jointes : « Voir en grand » montre les documents d'une fiche en grande vignette, l'un après l'autre, pour les lire, changer leur titre ou les supprimer.",
+  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-windows-4.9.9.0.zip",
+  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-windows-4.9.9.0.zip",
+  "sha256": "7fffd197683edc20fd5048a729e2bc3f37426c14c9c6ebeec00c820ccef3b1fc",
+  "signature": "97e321397ec88abf26eee9fbac1c0c6da3389b361937c1aa0730c803f569fd2ea655830593515a4840cb50e8a1dfb00b3106aed0a095093dfe5e08c7cd398908"
 }
