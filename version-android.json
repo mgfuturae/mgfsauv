@@ -1,8 +1,8 @@
 {
-  "version": "4.9.8.0",
-  "notes": "Tout en zip : sur ordinateur, les documents d'une fiche — ou de toute une rubrique, un dossier par fiche — réunis dans un zip posé sur le Bureau. Mes Impôts : « Dons » dans la liste du champ « Impôt ».",
-  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-android-4.9.8.0.apk",
-  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-android-4.9.8.0.apk",
-  "sha256": "f069b19edcb384f8ed9e170d9828328cbbba2752e81a8765885e87bd9fb06497",
-  "signature": "62dfd36965a9a9c12d1fd3473ea6807ada693773c7174dc3f028b96eb39a31bd91d3e255387336d7a8d68b977d2b2489a377c686496a9cb0294ef78357143602"
+  "version": "4.9.9.0",
+  "notes": "Décès d'un proche n'est plus dans le menu : il s'ouvre depuis Mes Proches, par son bouton. Pièces jointes : « Voir en grand » montre les documents d'une fiche en grande vignette, l'un après l'autre, pour les lire, changer leur titre ou les supprimer.",
+  "url": "https://raw.githubusercontent.com/mgfuturae/mgfsauv/main/ManageFuturae-android-4.9.9.0.apk",
+  "page": "https://github.com/mgfuturae/mgfsauv/blob/main/ManageFuturae-android-4.9.9.0.apk",
+  "sha256": "d61c8934fcf1be62585751c3595d5d9897d78470026ae78eff86b83ed63d5b0b",
+  "signature": "b09298a391ee001561e23116bba7195ba79bda6c792082d93ad11d6ad42e0fadf52276c3449a8be9bdcfacb61b8f22ea2beec49baa193445b479a26fdb374405"
 }
